@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Coin Sorting System Table</title>
+    <title>Coin Sorting System</title>
     <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            text-align: center;
+        }
         table {
             border-collapse: collapse;
-            width: 90%;
+            width: 95%;
+            margin: auto;
         }
         th, td {
             border: 1px solid black;
@@ -15,9 +23,20 @@
         th {
             background-color: #e6e6e6;
         }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
         a {
             color: blue;
             text-decoration: none;
+        }
+        .content {
+            margin-top: 30px;
+            width: 90%;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 16px;
+            line-height: 1.6;
         }
     </style>
 </head>
@@ -67,6 +86,26 @@
     </tr>
 
 </table>
+
+<div class="content">
+    <h3>About the System</h3>
+    <p>
+        The Coin Sorting System is an automated setup designed to classify and sort coins based on their physical characteristics 
+        such as size and color. The system uses a combination of electronic components like sensors, microcontrollers, and actuators 
+        along with mechanical structures like tracks and collection bins.
+    </p>
+
+    <p>
+        Initially, coins are fed into a hopper and allowed to roll down an inclined track using gravity. As each coin passes through 
+        the detection area, sensors such as IR and color sensors analyze the coin. Based on the detected properties, a microcontroller 
+        processes the data and controls a servo motor to direct the coin into the appropriate collection box.
+    </p>
+
+    <p>
+        This system is useful in applications like vending machines, banks, and automated kiosks where quick and accurate coin sorting 
+        is required.
+    </p>
+</div>
 
 </body>
 </html>
