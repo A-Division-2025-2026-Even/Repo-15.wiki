@@ -1,12 +1,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Coin Sorting and Counting Machine</title>
+    <title>Coin Sorting System Table</title>
     <style>
         table {
-            width: 100%;
             border-collapse: collapse;
-            font-family: Arial, sans-serif;
+            width: 90%;
         }
         th, td {
             border: 1px solid black;
@@ -14,60 +13,57 @@
             text-align: center;
         }
         th {
-            background-color: #f2f2f2;
+            background-color: #e6e6e6;
         }
-        caption {
-            font-size: 20px;
-            margin-bottom: 10px;
-            font-weight: bold;
+        a {
+            color: blue;
+            text-decoration: none;
         }
     </style>
 </head>
 <body>
 
+<h2>Coin Sorting System Components</h2>
+
 <table>
-    <caption>Table 1: Information Collected by Various Sources</caption>
     <tr>
-        <th rowspan="2">Sl. No.</th>
-        <th colspan="2">Components or Parts Used</th>
-        <th rowspan="2">Mechanism / Working Principle</th>
-        <th rowspan="2">Links</th>
-    </tr>
-    <tr>
-        <th>Electronics</th>
-        <th>Mechanical</th>
+        <th>Sl. No.</th>
+        <th>Electronics Components</th>
+        <th>Mechanical Components</th>
+        <th>Mechanism / Working Principle</th>
+        <th>Links</th>
     </tr>
 
     <tr>
         <td>1</td>
         <td>Arduino Uno, IR Sensor</td>
         <td>Hopper, Inclined Track</td>
-        <td>Coins move by gravity from hopper through track</td>
-        <td><a href="https://example.com/hopper">Link</a></td>
+        <td>Coins fall from hopper and move along a sloped track using gravity</td>
+        <td><a href="https://example.com/hopper">View</a></td>
     </tr>
 
     <tr>
         <td>2</td>
         <td>IR Break Beam Sensor</td>
         <td>Coin Guide Path</td>
-        <td>Sensor detects each passing coin</td>
-        <td><a href="https://example.com/ir-sensor">Link</a></td>
+        <td>Sensor detects each coin passing and sends signal to controller</td>
+        <td><a href="https://example.com/ir-sensor">View</a></td>
     </tr>
 
     <tr>
         <td>3</td>
         <td>RGB Color Sensor / Camera</td>
         <td>Sorting Gates</td>
-        <td>Coins identified based on color/size</td>
-        <td><a href="https://example.com/color-sensor">Link</a></td>
+        <td>Color/size of coin is detected and classified</td>
+        <td><a href="https://example.com/color-sensor">View</a></td>
     </tr>
 
     <tr>
         <td>4</td>
         <td>Servo Motor, LCD Display</td>
         <td>Collection Boxes</td>
-        <td>Servo directs coins into bins and display shows count</td>
-        <td><a href="https://example.com/servo">Link</a></td>
+        <td>Servo directs coins into correct bins and display shows count</td>
+        <td><a href="https://example.com/servo">View</a></td>
     </tr>
 
 </table>
