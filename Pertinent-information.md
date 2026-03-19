@@ -1,3 +1,5 @@
+**Pertinent Information**
+Data or facts directly related, applicable, and significant to the situation. It is the information that affects or influences the matter and is essential for accurate understanding, decision making and problem solving
 <!DOCTYPE html>
 <html>
 <head>
