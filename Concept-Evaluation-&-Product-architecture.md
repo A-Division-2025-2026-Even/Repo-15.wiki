@@ -72,6 +72,26 @@
 
 </body>
 </html>
+<table border="1" cellspacing="0" cellpadding="8">
+  <caption><strong>Activity 2.2 : Subsystem List</strong></caption>
+  <tr>
+    <th>SL. No.</th>
+    <th>Subsystem</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Coin Handling System</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Coin Sorting System</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Counting &amp; Interface Unit</td>
+  </tr>
+</table>
+
 
 <table border="1" cellspacing="0" cellpadding="8">
   <tr>
@@ -81,13 +101,13 @@
   </tr>
   <tr>
     <td><strong>Spatial</strong></td>
-    <td>Coins move from</td>
-    <td>Coins reach</td>
+    <td>Coins move from hopper/feeder</td>
+    <td>Coins reach counting sensor</td>
   </tr>
   <tr>
     <td><strong>Data</strong></td>
     <td>Detect coin entry</td>
-    <td>Send count data</td>
+    <td>Send count data to display</td>
   </tr>
 </table>
 <table border="1" cellspacing="0" cellpadding="8">
@@ -98,13 +118,13 @@
   </tr>
   <tr>
     <td><strong>Data</strong></td>
-    <td>Control coin feed if</td>
-    <td>Update count and</td>
+    <td>Control coin feed if jam occurs</td>
+    <td>Update count and value</td>
   </tr>
   <tr>
     <td><strong>Material</strong></td>
-    <td>Coins supply contin</td>
-    <td>Final coin count re</td>
+    <td>Coins supply continously</td>
+    <td>Final coin count recorded</td>
   </tr>
 </table>
 <table border="1" cellspacing="0" cellpadding="8">
@@ -115,13 +135,13 @@
   </tr>
   <tr>
     <td><strong>Spatial</strong></td>
-    <td>Hopper aligned wit</td>
-    <td>Sorting gates positi</td>
+    <td>Hopper aligned with sorter</td>
+    <td>Sorting gates positioned correctly</td>
   </tr>
   <tr>
     <td><strong>Data</strong></td>
-    <td>Starts/stops coin fe</td>
-    <td>Adjust sorting open</td>
+    <td>Starts/stops coin feed</td>
+    <td>Adjust sorting operation</td>
   </tr>
 </table>
 
