@@ -149,8 +149,58 @@
 
 
 
+1. Interaction details
 
 
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coin Counting System Table</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Coin Counting System Subsystems</caption>
+        <tr>
+            <th>Subsystem</th>
+            <th>Step 1</th>
+            <th>Step 2</th>
+            <th>Step 3</th>
+        </tr>
+        <tr>
+            <td>Spatial</td>
+            <td>Coins move from hopper/feeder</td>
+            <td>Coins travel toward sensor</td>
+            <td>Coins reach counting sensor</td>
+        </tr>
+        <tr>
+            <td>Data</td>
+            <td>Detect coin entry (sensor trigger)</td>
+            <td>Increment coin count</td>
+            <td>Send count data to display unit</td>
+        </tr>
+    </table>
+</body>
+</html>
 
 
