@@ -82,10 +82,68 @@
 
 
 
-
-
-
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Activity 2.2 : Subsystem List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fafafa;
+            margin: 40px;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: auto;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #e0e0e0;
+        }
+        caption {
+            font-size: 1.6em;
+            margin-bottom: 12px;
+            font-weight: bold;
+            color: #444;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Activity 2.2 : Subsystem List</caption>
+        <tr>
+            <th>SL. No.</th>
+            <th>Subsystem</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Coin Handling System</td>
+            <td>Accepts coins, validates authenticity, and directs them into the mechanism.</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Coin Sorting System</td>
+            <td>Sorts coins based on denomination, size, or type.</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Counting & Interface Unit</td>
+            <td>Counts sorted coins and provides user interface for display or control.</td>
+        </tr>
+    </table>
+</body>
+</html>
 
 
 
