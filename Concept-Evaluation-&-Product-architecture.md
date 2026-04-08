@@ -73,6 +73,57 @@
 </body>
 </html>
 
+<table border="1" cellspacing="0" cellpadding="8">
+  <tr>
+    <th>Subsystem 1</th>
+    <th>Subsystem 2</th>
+    <th>Subsystem 3</th>
+  </tr>
+  <tr>
+    <td><strong>Spatial</strong></td>
+    <td>Coins move from</td>
+    <td>Coins reach</td>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td>Detect coin entry</td>
+    <td>Send count data</td>
+  </tr>
+</table>
+<table border="1" cellspacing="0" cellpadding="8">
+  <tr>
+    <th>Subsystem 2</th>
+    <th>Subsystem 1</th>
+    <th>Subsystem 3</th>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td>Control coin feed if</td>
+    <td>Update count and</td>
+  </tr>
+  <tr>
+    <td><strong>Material</strong></td>
+    <td>Coins supply contin</td>
+    <td>Final coin count re</td>
+  </tr>
+</table>
+<table border="1" cellspacing="0" cellpadding="8">
+  <tr>
+    <th>Subsystem 3</th>
+    <th>Subsystem 1</th>
+    <th>Subsystem 2</th>
+  </tr>
+  <tr>
+    <td><strong>Spatial</strong></td>
+    <td>Hopper aligned wit</td>
+    <td>Sorting gates positi</td>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td>Starts/stops coin fe</td>
+    <td>Adjust sorting open</td>
+  </tr>
+</table>
 
 
 
